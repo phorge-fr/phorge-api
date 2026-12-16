@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.16.1](https://github.com/phorge-fr/phorge-api/compare/v0.16.0...v0.16.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.4 ([4847652](https://github.com/phorge-fr/phorge-api/commit/48476526f2fe8e49d85761a8f59e0082b7de20c1))
+* **deps:** update kubernetes monorepo to v0.37.4 ([d986257](https://github.com/phorge-fr/phorge-api/commit/d986257628600ae5556ccef9f703f738d9d77add))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([5893b12](https://github.com/phorge-fr/phorge-api/commit/5893b1240c17b54bc1fa254c0d87fb4732cb4f06))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([f5c2a14](https://github.com/phorge-fr/phorge-api/commit/f5c2a14b31989811a51fabd13e5dbf3362358878))
+
 ## [0.16.0](https://github.com/phorge-fr/phorge-api/compare/v0.15.1...v0.16.0) (2026-11-14)
 
 
